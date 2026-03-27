@@ -93,3 +93,13 @@ I build production-grade MCP servers for companies. **[Hire me →](https://spin
 ---
 
 ⭐ **Star this repo** if you find it useful — more examples added weekly.
+
+---
+
+## Author
+
+Built by Alex Spinov — I build production-grade web scrapers and data tools.
+
+- [88+ ready-made scrapers on Apify](https://apify.com/knotless_cadence) — Reddit, YouTube, HN, Trustpilot, and more
+- Custom scraper or API integration in 24-48h
+- Email: **spinov001@gmail.com**
