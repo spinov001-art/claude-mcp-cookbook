@@ -88,7 +88,7 @@ if __name__ == "__main__":
 
 ## Need Custom MCP Servers?
 
-I build production-grade MCP servers for companies. **[Hire me →](https://spinov001-art.github.io)**
+I build production-grade MCP servers for companies. **📧 **spinov001@gmail.com** — custom quote in 2 hours**
 
 ---
 
