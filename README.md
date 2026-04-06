@@ -82,7 +82,7 @@ if __name__ == "__main__":
 
 ## Related Projects
 
-- [Awesome Web Scraping 2026](https://github.com/spinov001-art/awesome-web-scraping-2026) — 77+ scraping tools
+- [Awesome Web Scraping](https://github.com/spinov001-art/awesome-web-scraping) — 130+ scraping tools, 400+ weekly clones
 - [AI Market Research Reports](https://github.com/spinov001-art/ai-market-research-reports) — 500+ free reports
 - [MCP Servers Collection](https://github.com/spinov001-art/mcp-servers-collection) — Production MCP servers on Apify
 
